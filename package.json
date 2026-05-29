@@ -1,0 +1,18 @@
+{
+  "name": "ecommerce",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run client\" \"npm run server\"",
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server"
+  },
+  "author": "lansow",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "concurrently": "^9.2.1",
+    "zod": "^4.3.6",
+    "zod-ir": "^1.6.5"
+  }
+}

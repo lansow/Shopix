@@ -1,0 +1,1582 @@
+
+========================================
+⏰ Time: 2026-02-17T21:23:04.003Z
+❌ Error:
+ReferenceError: یphone is not defined
+Stack: ReferenceError: یphone is not defined
+    at UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:51:61)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.0.2
+    - Body: {"fullName":"علی رضایی","phone":"0912345684","password":"StrongPass123!"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-18T19:42:23.793Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:71:9)
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.1
+    - Body: {"fullName":"شیص عیص","phone":"09121563866","password":"StrongPass123!"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-18T19:42:24.758Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:71:9)
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.1
+    - Body: {"fullName":"شیص عیص","phone":"09121563866","password":"StrongPass123!"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-18T19:42:25.358Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:71:9)
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.1
+    - Body: {"fullName":"شیص عیص","phone":"09121563866","password":"StrongPass123!"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-18T19:42:25.905Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:71:9)
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.1
+    - Body: {"fullName":"شیص عیص","phone":"09121563866","password":"StrongPass123!"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-18T19:42:26.681Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:71:9)
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.1
+    - Body: {"fullName":"شیص عیص","phone":"09121563866","password":"StrongPass123!"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-18T19:42:27.416Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:71:9)
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.1
+    - Body: {"fullName":"شیص عیص","phone":"09121563866","password":"StrongPass123!"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-18T19:43:06.574Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.users index: phone_1 dup key: { phone: "09121563866" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:71:9)
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.1
+    - Body: {"fullName":"شیص عیص","phone":"09121563866","password":"StrongPass123!"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-19T21:56:12.570Z
+❌ Error:
+TypeError: verifyCaptcha is not a function
+Stack: TypeError: verifyCaptcha is not a function
+    at UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:29:36)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/user.js:11:32
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"fullName":"شیص عیص","phone":"09121563884","password":"StrongPass123!","captchaValue":"true"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-19T21:56:13.558Z
+❌ Error:
+TypeError: verifyCaptcha is not a function
+Stack: TypeError: verifyCaptcha is not a function
+    at UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:29:36)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/user.js:11:32
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"fullName":"شیص عیص","phone":"09121563884","password":"StrongPass123!","captchaValue":"true"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-02-19T22:07:23.174Z
+❌ Error:
+ReferenceError: phone is not defined
+Stack: ReferenceError: phone is not defined
+    at UserController.registerUser (/home/lansow/projects/react/ecommerce/server/src/controllers/userController.js:56:11)
+    [Request Info]
+    - Method: POST
+    - URL: /api/user/register
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"fullName":"شیص عیص","email":"email@gmail.com","password":"StrongPass123!","captchaValue":"true"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-08T21:31:06.833Z
+❌ Error:
+ReferenceError: uploadDir is not defined
+Stack: ReferenceError: uploadDir is not defined
+    at storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:52:35)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"hahaha","storeInfo":"hehehehehhe","storeAdress":"jhawdhjgawhdjg,hjawdghjwgd,jhawgdjhgawd,wadwad","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-08T21:36:06.781Z
+❌ Error:
+ReferenceError: newUser is not defined
+Stack: ReferenceError: newUser is not defined
+    at storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:94:23)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"یستنبتسایب","storeInfo":"شایلتشصالیشصیشصی","storeAdress":"یطبلسیلیل یویب بسیل یبل بیل یبل ","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-08T21:45:12.873Z
+❌ Error:
+ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+Stack: ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"یستنبتسایب","storeInfo":"شایلتشصالیشصیشصی","storeAdress":"یطبلسیلیل یویب بسیل یبل بیل یبل ","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-08T21:47:02.424Z
+❌ Error:
+ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+Stack: ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"یستنبتسایب","storeInfo":"شایلتشصالیشصیشصی","storeAdress":"یطبلسیلیل یویب بسیل یبل بیل یبل ","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-08T21:48:01.928Z
+❌ Error:
+ReferenceError: bannerImageFile is not defined
+Stack: ReferenceError: bannerImageFile is not defined
+    at storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:57:31)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"یستنبتسایب","storeInfo":"شایلتشصالیشصیشصی","storeAdress":"یطبلسیلیل یویب بسیل یبل بیل یبل ","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-08T21:48:27.464Z
+❌ Error:
+ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+Stack: ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"یستنبتسایب","storeInfo":"شایلتشصالیشصیشصی","storeAdress":"یطبلسیلیل یویب بسیل یبل بیل یبل ","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-08T21:51:07.803Z
+❌ Error:
+ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+Stack: ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"یستنبتسایب","storeInfo":"شایلتشصالیشصیشصی","storeAdress":"یطبلسیلیل یویب بسیل یبل بیل یبل ","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-08T21:52:25.205Z
+❌ Error:
+ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+Stack: ValidationError: Store validation failed: storeBanner: Path `storeBanner` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"یستنبتسایب","storeInfo":"شایلتشصالیشصیشصی","storeAdress":"یطبلسیلیل یویب بسیل یبل بیل یبل ","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-09T23:47:18.127Z
+❌ Error:
+TypeError: Cannot convert object to primitive value
+Stack: TypeError: Cannot convert object to primitive value
+    at storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:43:32)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"سینتباسیتنباناسیبنتا","storeInfo":"سینتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-09T23:50:37.751Z
+❌ Error:
+TypeError: Cannot convert object to primitive value
+Stack: TypeError: Cannot convert object to primitive value
+    at storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:43:32)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیتنباناسیبنتا","storeInfo":"سینتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-09T23:51:32.612Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "سینتباسیتنباناسیبنتا" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "سینتباسیتنباناسیبنتا" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:96:7)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیتنباناسیبنتا","storeInfo":"سینتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-09T23:53:04.696Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "سینتباسیتنباناسیبنتا" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "سینتباسیتنباناسیبنتا" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:98:7)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"سینتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-09T23:53:17.417Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "سینتباسیتنباناسیبنتا" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "سینتباسیتنباناسیبنتا" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:98:7)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"سینتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-09T23:53:22.686Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeAdress_1 dup key: { storeAdress: "سینتباسیتنباناسیبنتا" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeAdress_1 dup key: { storeAdress: "سینتباسیتنباناسیبنتا" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:98:7)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-09T23:53:39.785Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeAdress_1 dup key: { storeAdress: "سینتباسیتنباناسیبنتا" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeAdress_1 dup key: { storeAdress: "سینتباسیتنباناسیبنتا" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:98:7)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-09T23:53:53.130Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeAdress_1 dup key: { storeAdress: "سینتباسیتنباناسیبنتا" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeAdress_1 dup key: { storeAdress: "سینتباسیتنباناسیبنتا" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:98:7)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T00:00:37.233Z
+❌ Error:
+ReferenceError: profileImagePath is not defined
+Stack: ReferenceError: profileImagePath is not defined
+    at storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:68:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:09:32.337Z
+❌ Error:
+ValidationError: Store validation failed: status: `offline` is not a valid enum value for path `status`.
+Stack: ValidationError: Store validation failed: status: `offline` is not a valid enum value for path `status`.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 6)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:16:50.603Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:18:08.672Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:18:09.344Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:18:09.547Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:18:59.028Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:19:50.054Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:19:50.848Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:19:51.100Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:20:24.240Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:20:24.878Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:20:25.179Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:22:03.959Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:22:04.615Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:41:12.505Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:42:22.532Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:43:14.363Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:43:14.952Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:43:15.130Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:43:15.294Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:43:23.381Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:44:06.399Z
+❌ Error:
+ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+Stack: ValidationError: Store validation failed: ownerId: Path `ownerId` is required.
+    at Document.invalidate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3393:32)
+    at validatePath (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3168:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Promise.all (index 0)
+    at async model.$__validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:3109:3)
+    at async model.validate (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/document.js:2680:5)
+    at async model.validateBeforeSave (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/plugins/validateBeforeSave.js:34:7)
+    at async Kareem.execPre (/home/lansow/projects/react/ecommerce/server/node_modules/kareem/index.js:65:24)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:369:5)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T12:45:07.759Z
+❌ Error:
+ReferenceError: userId is not defined
+Stack: ReferenceError: userId is not defined
+    at storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:24:30)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:18:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at done (/home/lansow/projects/react/ecommerce/server/node_modules/multer/lib/make-middleware.js:59:7)
+    at indicateDone (/home/lansow/projects/react/ecommerce/server/node_modules/multer/lib/make-middleware.js:63:68)
+    at Multipart.<anonymous> (/home/lansow/projects/react/ecommerce/server/node_modules/multer/lib/make-middleware.js:187:7)
+    at Multipart.emit (node:events:518:28)
+    at emitCloseNT (node:internal/streams/destroy:148:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"ینتباسیناسیبنتا","storeInfo":"نتباسیتنباناسیبنتا","storeAdress":"سینتباسیتنباناسیبنتا","storeCategory":"1","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-10T13:10:59.972Z
+❌ Error:
+ReferenceError: savedStore is not defined
+Stack: ReferenceError: savedStore is not defined
+    at storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:101:29)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"شلوار جین مهدی","storeInfo":"ما اینجا بهترین شلوار های دنیا رو میفروشیم","storeAdress":"ایران تهران بومهن","storeCategory":"10","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:02:29.091Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "ما اینجا بهترین شلوار های دنیا رو میفروشیم" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "ما اینجا بهترین شلوار های دنیا رو میفروشیم" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:91:26)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"شلوار جین محمد","storeInfo":"ما اینجا بهترین شلوار های دنیا رو میفروشیم","storeAdress":"ایران تهران بومهن","storeCategory":"10","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:02:59.607Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "ما اینجا بهترین شلوار های دنیا رو میفروشیم" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeInfo_1 dup key: { storeInfo: "ما اینجا بهترین شلوار های دنیا رو میفروشیم" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:91:26)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"شلوار جین محمد","storeInfo":"ما اینجا بهترین شلوار های دنیا رو میفروشیم","storeAdress":"ایران تهران بومهن","storeCategory":"10","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:03:30.499Z
+❌ Error:
+MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeAdress_1 dup key: { storeAdress: "ایران تهران بومهن" }
+Stack: MongoServerError: E11000 duplicate key error collection: lecommerce.stores index: storeAdress_1 dup key: { storeAdress: "ایران تهران بومهن" }
+    at InsertOneOperation.handleOk (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/insert.js:51:19)
+    at tryOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:216:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/operations/execute_operation.js:80:16)
+    at async Collection.insertOne (/home/lansow/projects/react/ecommerce/server/node_modules/mongodb/lib/collection.js:154:16)
+    at async model.$__save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:398:16)
+    at async model.save (/home/lansow/projects/react/ecommerce/server/node_modules/mongoose/lib/model.js:609:5)
+    at async storeController.addStore (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:91:26)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"شلوار جین محمد","storeInfo":"ما اینجا بهترین شلوار هی دنیا رو میفروشیم","storeAdress":"ایران تهران بومهن","storeCategory":"10","website":"https://helionix.ir","captchaValue":"0"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:39:35.129Z
+❌ Error:
+TypeError: Cannot destructure property 'storeName' of 'req.body' as it is undefined.
+Stack: TypeError: Cannot destructure property 'storeName' of 'req.body' as it is undefined.
+    at storeController.StoreProfile (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:151:15)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:26:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/profile
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:40:00.741Z
+❌ Error:
+TypeError: Cannot destructure property 'storeName' of 'req.body' as it is undefined.
+Stack: TypeError: Cannot destructure property 'storeName' of 'req.body' as it is undefined.
+    at storeController.StoreProfile (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:151:15)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:26:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/profile
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:40:01.276Z
+❌ Error:
+TypeError: Cannot destructure property 'storeName' of 'req.body' as it is undefined.
+Stack: TypeError: Cannot destructure property 'storeName' of 'req.body' as it is undefined.
+    at storeController.StoreProfile (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:151:15)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:26:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/profile
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:40:01.476Z
+❌ Error:
+TypeError: Cannot destructure property 'storeName' of 'req.body' as it is undefined.
+Stack: TypeError: Cannot destructure property 'storeName' of 'req.body' as it is undefined.
+    at storeController.StoreProfile (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:151:15)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:26:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/profile
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:41:08.719Z
+❌ Error:
+ReferenceError: Cannot access 'Store' before initialization
+Stack: ReferenceError: Cannot access 'Store' before initialization
+    at storeController.StoreProfile (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:152:21)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:26:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/profile
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"شلوار جین مهدی"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:41:09.337Z
+❌ Error:
+ReferenceError: Cannot access 'Store' before initialization
+Stack: ReferenceError: Cannot access 'Store' before initialization
+    at storeController.StoreProfile (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:152:21)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:26:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/profile
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"شلوار جین مهدی"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:41:09.545Z
+❌ Error:
+ReferenceError: Cannot access 'Store' before initialization
+Stack: ReferenceError: Cannot access 'Store' before initialization
+    at storeController.StoreProfile (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:152:21)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:26:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/profile
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"شلوار جین مهدی"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-12T15:41:53.980Z
+❌ Error:
+ReferenceError: Cannot access 'Store' before initialization
+Stack: ReferenceError: Cannot access 'Store' before initialization
+    at storeController.StoreProfile (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:152:21)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:26:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:942:7
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async /home/lansow/projects/react/ecommerce/server/node_modules/express-rate-limit/dist/index.cjs:825:5
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/profile
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {"storeName":"شلوار جین مهدی"}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-18T11:10:25.402Z
+❌ Error:
+TypeError: Cannot destructure property 'captchaValue' of 'req.body' as it is undefined.
+Stack: TypeError: Cannot destructure property 'captchaValue' of 'req.body' as it is undefined.
+    at storeController.addProduct (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:218:9)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:32:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:117:3)
+    at handle (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:295:15
+    at processParams (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:582:12)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:291:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add-product
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-18T11:10:55.271Z
+❌ Error:
+TypeError: Cannot destructure property 'captchaValue' of 'req.body' as it is undefined.
+Stack: TypeError: Cannot destructure property 'captchaValue' of 'req.body' as it is undefined.
+    at storeController.addProduct (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:218:9)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:32:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:117:3)
+    at handle (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:295:15
+    at processParams (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:582:12)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:291:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add-product
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-18T11:11:07.326Z
+❌ Error:
+TypeError: Cannot destructure 'req.body' as it is undefined.
+Stack: TypeError: Cannot destructure 'req.body' as it is undefined.
+    at storeController.addProduct (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:204:13)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:32:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:117:3)
+    at handle (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:295:15
+    at processParams (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:582:12)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:291:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add-product
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-18T11:11:26.226Z
+❌ Error:
+ReferenceError: captchaValue is not defined
+Stack: ReferenceError: captchaValue is not defined
+    at storeController.addProduct (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:221:7)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:32:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:117:3)
+    at handle (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at /home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:295:15
+    at processParams (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:582:12)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/index.js:291:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add-product
+    - IP: ::1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-18T15:30:59.757Z
+❌ Error:
+TypeError: Cannot destructure property 'productName' of 'req.body' as it is undefined.
+Stack: TypeError: Cannot destructure property 'productName' of 'req.body' as it is undefined.
+    at storeController.addProduct (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:205:9)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:33:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at authenticate (/home/lansow/projects/react/ecommerce/server/src/middleware/auth.js:48:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add-product
+    - IP: ::ffff:127.0.0.1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+
+
+========================================
+⏰ Time: 2026-04-18T15:31:34.143Z
+❌ Error:
+TypeError: Cannot destructure property 'productName' of 'req.body' as it is undefined.
+Stack: TypeError: Cannot destructure property 'productName' of 'req.body' as it is undefined.
+    at storeController.addProduct (/home/lansow/projects/react/ecommerce/server/src/controllers/storeController.js:205:9)
+    at /home/lansow/projects/react/ecommerce/server/src/routes/store.js:33:33
+    at Layer.handleRequest (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/layer.js:152:17)
+    at next (/home/lansow/projects/react/ecommerce/server/node_modules/router/lib/route.js:157:13)
+    at authenticate (/home/lansow/projects/react/ecommerce/server/src/middleware/auth.js:48:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    [Request Info]
+    - Method: POST
+    - URL: /api/store/add-product
+    - IP: ::ffff:127.0.0.1
+    - User-Agent: bruno-runtime/3.1.2
+    - Body: {}
+    
+========================================
+

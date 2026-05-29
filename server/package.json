@@ -1,0 +1,29 @@
+{
+  "name": "lecommerce-backend",
+  "version": "0.1.0",
+  "description": "backend development for lecommerce",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/server.js"
+  },
+  "author": "lansow",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "express-slow-down": "^3.0.1",
+    "express-validator": "^7.3.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.6",
+    "multer": "^2.0.2",
+    "nodemon": "^3.1.11",
+    "rate-limit-redis": "^4.3.1",
+    "redis": "^5.11.0",
+    "zod": "^4.3.6"
+  }
+}

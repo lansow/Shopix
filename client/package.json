@@ -1,0 +1,19 @@
+{
+  "name": "lecommerce-frontend",
+  "version": "0.1.0",
+  "description": "frontend development for lecommerce",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zustand": "^5.0.10"
+  },
+  "author": "lansow",
+  "license": "ISC"
+}
